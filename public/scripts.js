@@ -406,7 +406,7 @@ function renderQuestion(){
     return;
   }
   const q = questions[currentQuestion];
-  instructionsEl.textContent = q.instructions + " (Example: " + q.example + ")";
+  instructionsEl.textContent = q.instructions + " (Hint: " + q.hint + ")";
   questionEl.textContent = q.question;
   optionsEl.innerHTML = "";
   q.options.forEach((opt,i)=>{
