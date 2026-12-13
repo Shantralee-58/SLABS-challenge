@@ -54,7 +54,7 @@ const questions = [
         question: "3, 6, 9, 12, 15, ?",
         options: ["17", "18", "20", "21"],
         answer: 1,
-        example: "Add 3 to each number."
+        hint: "Look for a consistent relationship between neighbouring numbers."
     },
 
     {
@@ -62,7 +62,7 @@ const questions = [
         question: "1, 4, 9, 16, 25, ?",
         options: ["30", "35", "36", "49"],
         answer: 2,
-        example: "These are consecutive square numbers: 1², 2², 3², 4², 5², so the next is 6²."
+        hint: "Think about familiar number patterns and how they are constructed."
     },
 
     {
@@ -70,7 +70,7 @@ const questions = [
         question: "B, D, G, K, P, ?",
         options: ["T", "U", "V", "W"],
         answer: 2,
-        example: "The letter jumps increase by +2, +3, +4, +5, then +6."
+        hint: "Pay attention to the alphabetical positions of the letters."
     },
 
     {
@@ -78,7 +78,7 @@ const questions = [
         question: "4, 8, 16, 32, 64, ?",
         options: ["96", "112", "128", "132"],
         answer: 2,
-        example: "Multiply each number by 2."
+        hint: "Look for a repeated mathematical operation."
     },
 
     {
@@ -86,7 +86,7 @@ const questions = [
         question: "Which symbol comes next?\n\n◆ ● ◆ ● ◆ ● ?",
         options: ["●", "◆", "▲", "■"],
         answer: 1,
-        example: "The diamond and circle alternate."
+        hint: "Observe the order in which the shapes appear."
     },
 
     {
@@ -94,7 +94,7 @@ const questions = [
         question: "A bag contains 5 red balls, 7 blue balls and 8 green balls. If one ball is selected randomly, what is the probability of selecting a blue ball?",
         options: ["7/20", "5/20", "8/20", "1/4"],
         answer: 0,
-        example: "There are 20 balls in total, and 7 are blue. Probability = 7/20."
+        hint: "Consider how probability compares favourable outcomes with all possible outcomes."
     },
 
     {
@@ -102,7 +102,7 @@ const questions = [
         question: "If CAT is coded as DBU, how would DOG be coded?",
         options: ["EPH", "EOG", "FPH", "DPI"],
         answer: 0,
-        example: "Move every letter one position forward in the alphabet."
+        hint: "Think about how letters can be shifted through the alphabet."
     },
 
     {
@@ -110,7 +110,7 @@ const questions = [
         question: "A car travels 360 km in 4 hours at a constant speed. How long will it take to travel 450 km at the same speed?",
         options: ["4 hours", "5 hours", "6 hours", "7 hours"],
         answer: 1,
-        example: "Speed = 360 ÷ 4 = 90 km/h. Time = 450 ÷ 90 = 5 hours."
+        hint: "Consider the relationship between distance, speed and time."
     },
 
     {
@@ -118,7 +118,7 @@ const questions = [
         question: "Which word is the opposite of 'Scarce'?",
         options: ["Rare", "Limited", "Abundant", "Insufficient"],
         answer: 2,
-        example: "Scarce means limited or insufficient. Abundant means available in large quantities."
+        hint: "Think about the meaning of the word and identify its opposite."
     },
 
     {
@@ -126,7 +126,7 @@ const questions = [
         question: "If 5 machines take 5 minutes to manufacture 5 products, how long would 100 machines take to manufacture 100 products, assuming all machines work at the same rate?",
         options: ["5 minutes", "20 minutes", "100 minutes", "500 minutes"],
         answer: 0,
-        example: "Each machine produces one product in 5 minutes. Therefore, 100 machines produce 100 products in 5 minutes."
+        hint: "Focus on how the number of machines relates to the number of products."
     },
 
 
@@ -137,7 +137,7 @@ const questions = [
         question: "1, 1, 2, 3, 5, 8, 13, ?",
         options: ["18", "20", "21", "24"],
         answer: 2,
-        example: "Each number is the sum of the two numbers before it: 8 + 13 = 21."
+        hint: "Look at how earlier terms in the sequence relate to later terms."
     },
 
     {
@@ -145,7 +145,7 @@ const questions = [
         question: "2, 5, 10, 17, 26, ?",
         options: ["35", "36", "37", "38"],
         answer: 2,
-        example: "The differences are +3, +5, +7, +9. The next difference is +11."
+        hint: "Compare the gaps between consecutive numbers for a changing pattern."
     },
 
     {
@@ -153,7 +153,7 @@ const questions = [
         question: "Find the missing number:\n\n2   3   6\n3   4   12\n4   5   ?",
         options: ["18", "20", "24", "25"],
         answer: 1,
-        example: "Multiply the first number in each row by the second number."
+        hint: "Look for a mathematical relationship connecting the numbers in each row."
     },
 
     {
@@ -161,7 +161,7 @@ const questions = [
         question: "C, F, J, O, U, ?",
         options: ["A", "B", "C", "D"],
         answer: 1,
-        example: "The jumps increase by +3, +4, +5, +6, then +7. Continue counting from U and wrap around the alphabet."
+        hint: "Pay attention to the changing distances between letters in the alphabet."
     },
 
     {
@@ -169,7 +169,7 @@ const questions = [
         question: "The ratio of boys to girls in a class is 3:5. If there are 24 boys, how many girls are there?",
         options: ["30", "35", "40", "45"],
         answer: 2,
-        example: "Three parts represent 24 boys. One part is 8, so five parts represent 40 girls."
+        hint: "Use the ratio to understand how the two groups compare in size."
     },
 
     {
@@ -182,7 +182,7 @@ const questions = [
             "All RON are VEX"
         ],
         answer: 1,
-        example: "If every VEX belongs to RON, and no RON belongs to KEL, then no VEX can belong to KEL."
+        hint: "Follow the statements carefully and identify what must always be true."
     },
 
     {
@@ -190,7 +190,7 @@ const questions = [
         question: "A train travels 420 km in 6 hours. At the same speed, how far will it travel in 9 hours?",
         options: ["560 km", "600 km", "630 km", "680 km"],
         answer: 2,
-        example: "Speed = 420 ÷ 6 = 70 km/h. Distance = 70 × 9 = 630 km."
+        hint: "Consider the rate of travel and how it changes with time."
     },
 
     {
@@ -198,7 +198,7 @@ const questions = [
         question: "4, 12, 36, 108, ?",
         options: ["216", "288", "324", "432"],
         answer: 2,
-        example: "Multiply each number by 3."
+        hint: "Look for a repeated operation connecting each term to the next."
     },
 
     {
@@ -206,7 +206,7 @@ const questions = [
         question: "What is the smaller angle between the hour hand and minute hand of a clock at exactly 3:30?",
         options: ["60°", "75°", "90°", "105°"],
         answer: 1,
-        example: "At 3:30, the minute hand is at 180° and the hour hand is at 105°. The difference is 75°."
+        hint: "Remember that both clock hands move continuously around the clock face."
     },
 
     {
@@ -214,7 +214,7 @@ const questions = [
         question: "A box contains 4 white balls, 6 black balls and 10 yellow balls. What is the probability of selecting a ball that is NOT yellow?",
         options: ["1/4", "1/2", "3/4", "2/5"],
         answer: 1,
-        example: "There are 10 non-yellow balls out of 20 total balls. Probability = 10/20 = 1/2."
+        hint: "Separate the outcomes that meet the condition from those that do not."
     },
 
     {
@@ -222,7 +222,7 @@ const questions = [
         question: "Which word can be formed by rearranging the letters of LISTEN?",
         options: ["SILENT", "LITTLE", "STOLEN", "TINSEL"],
         answer: 0,
-        example: "Rearrange all six letters to form SILENT."
+        hint: "Look carefully at the letters and consider possible word arrangements."
     },
 
     {
@@ -230,7 +230,7 @@ const questions = [
         question: "Four people, A, B, C and D, finish a race.\n\n• D finishes before A.\n• A finishes before B.\n• B finishes before C.\n\nWho must finish first?",
         options: ["A", "B", "C", "D"],
         answer: 3,
-        example: "The order must be D, A, B, C."
+        hint: "Translate the statements into a sequence of positions."
     },
 
     {
@@ -238,7 +238,7 @@ const questions = [
         question: "3, 6, 11, 18, 27, ?",
         options: ["36", "37", "38", "40"],
         answer: 2,
-        example: "The differences are +3, +5, +7, +9. The next difference is +11."
+        hint: "Examine the differences between consecutive terms for a pattern."
     },
 
     {
@@ -246,7 +246,7 @@ const questions = [
         question: "Worker A can complete a task in 6 days. Worker B can complete the same task in 3 days. If they work together at their usual rates, how many days will they take to complete the task?",
         options: ["1 day", "2 days", "3 days", "4 days"],
         answer: 1,
-        example: "A completes 1/6 per day and B completes 1/3 per day. Together they complete 1/2 per day, so the task takes 2 days."
+        hint: "Think about how individual work rates combine when people work together."
     },
 
     {
@@ -254,7 +254,7 @@ const questions = [
         question: "The average of five consecutive odd numbers is 19. What is the largest number?",
         options: ["21", "23", "25", "27"],
         answer: 1,
-        example: "The middle number of five consecutive odd numbers is their average. The numbers are 15, 17, 19, 21 and 23."
+        hint: "Remember how the average relates to the middle value in an ordered set."
     },
 
 
@@ -265,7 +265,7 @@ const questions = [
         question: "2, 6, 12, 20, 30, 42, ?",
         options: ["54", "56", "58", "60"],
         answer: 1,
-        example: "The differences are +4, +6, +8, +10, +12. The next difference is +14."
+        hint: "Study the changing differences between consecutive terms."
     },
 
     {
@@ -273,7 +273,7 @@ const questions = [
         question: "Z, W, S, N, H, ?",
         options: ["A", "B", "C", "D"],
         answer: 0,
-        example: "Move backwards through the alphabet by 3, 4, 5, 6 and then 7 positions."
+        hint: "Pay attention to the direction and size of each alphabetical movement."
     },
 
     {
@@ -286,7 +286,7 @@ const questions = [
             "32, 53, 85"
         ],
         answer: 2,
-        example: "Each number is the sum of the previous two. The next numbers are 13 + 21 = 34, 21 + 34 = 55, and 34 + 55 = 89."
+        hint: "Look for a sequence in which earlier terms influence later terms."
     },
 
     {
@@ -294,7 +294,7 @@ const questions = [
         question: "If:\n\n2 × 5 = 12\n3 × 6 = 21\n4 × 7 = ?",
         options: ["28", "30", "32", "35"],
         answer: 2,
-        example: "The hidden rule is (first number × second number) + first number. Therefore, (4 × 7) + 4 = 32."
+        hint: "Investigate whether the multiplication symbol represents an ordinary operation or a hidden rule."
     },
 
     {
@@ -302,7 +302,7 @@ const questions = [
         question: "3, 8, 18, 38, 78, ?",
         options: ["148", "156", "158", "160"],
         answer: 2,
-        example: "Multiply by 2 and add 2 each time."
+        hint: "Look for a repeated combination of mathematical operations."
     },
 
     {
@@ -315,7 +315,7 @@ const questions = [
             "All VEKS are TAMS"
         ],
         answer: 1,
-        example: "Some TAMS are GLIPS, all GLIPS are NORKS, and no NORKS are VEKS. Therefore, those TAMS cannot be VEKS."
+        hint: "Separate the information into logical statements and follow their implications."
     },
 
     {
@@ -323,7 +323,7 @@ const questions = [
         question: "Find the missing number:\n\n2    4    20\n3    5    34\n4    6    ?",
         options: ["48", "50", "52", "54"],
         answer: 2,
-        example: "The third number is the sum of the squares of the first two numbers. 2² + 4² = 20; 3² + 5² = 34; therefore 4² + 6² = 52."
+        hint: "Look for a relationship involving the individual values in each row."
     },
 
     {
@@ -331,7 +331,7 @@ const questions = [
         question: "Four people must cross a bridge at night using one torch. Only two can cross at a time, and the torch must always accompany the people crossing. Their crossing times are 1, 2, 7 and 10 minutes. When two cross together, they move at the slower person's speed.\n\nWhat is the minimum total time for everyone to cross?",
         options: ["15 minutes", "16 minutes", "17 minutes", "20 minutes"],
         answer: 2,
-        example: "1 and 2 cross (2 min); 1 returns (1 min); 7 and 10 cross (10 min); 2 returns (2 min); 1 and 2 cross again (2 min). Total = 17 minutes."
+        hint: "Think strategically about the order of crossings and the need to return the torch."
     },
 
     {
@@ -339,7 +339,7 @@ const questions = [
         question: "A father is currently four times as old as his son. In 12 years, the father will be twice as old as his son. How old is the father now?",
         options: ["24 years", "32 years", "36 years", "40 years"],
         answer: 0,
-        example: "Let the son's age be x. Father = 4x. In 12 years: 4x + 12 = 2(x + 12). Therefore x = 6 and the father is 24."
+        hint: "Translate the age relationships into equations involving present and future ages."
     },
 
     {
@@ -347,7 +347,7 @@ const questions = [
         question: "A bag contains 3 red balls and 2 blue balls. Two balls are selected randomly, one after the other, WITHOUT replacing the first ball.\n\nWhat is the probability that both balls are red?",
         options: ["1/5", "3/10", "2/5", "1/2"],
         answer: 1,
-        example: "The probability of the first red ball is 3/5. The probability of the second red ball is 2/4. Therefore, 3/5 × 2/4 = 6/20 = 3/10."
+        hint: "Remember that the first selection changes the possible outcomes of the second selection."
     },
 
     {
@@ -355,7 +355,7 @@ const questions = [
         question: "A vehicle travels from Town A to Town B at 60 km/h and returns along the same route at 40 km/h.\n\nWhat is its average speed for the entire journey?",
         options: ["45 km/h", "48 km/h", "50 km/h", "52 km/h"],
         answer: 1,
-        example: "For equal distances, average speed = 2 × first speed × second speed ÷ (first speed + second speed). Therefore, (2 × 60 × 40) ÷ 100 = 48 km/h."
+        hint: "Consider how average speed behaves when the journey covers equal distances at different speeds."
     },
 
     {
@@ -363,7 +363,7 @@ const questions = [
         question: "2, 6, 24, 120, 720, ?",
         options: ["1440", "2880", "3600", "5040"],
         answer: 3,
-        example: "The multipliers increase consecutively: ×3, ×4, ×5, ×6. The next multiplier is ×7, so 720 × 7 = 5040."
+        hint: "Look for a relationship between each term and its position in the sequence."
     },
 
     {
@@ -371,7 +371,7 @@ const questions = [
         question: "In a group of five people, everyone shakes hands exactly once with every other person. How many handshakes take place in total?",
         options: ["5", "8", "10", "15"],
         answer: 2,
-        example: "Each handshake is between a unique pair. The total is 5 × 4 ÷ 2 = 10."
+        hint: "Consider how many unique pairs can be formed from a group."
     },
 
     {
@@ -379,15 +379,15 @@ const questions = [
         question: "A clock shows exactly 3:15. What is the smaller angle between the hour hand and minute hand?",
         options: ["0°", "7.5°", "15°", "22.5°"],
         answer: 1,
-        example: "The minute hand is at 90°. The hour hand has moved 7.5° beyond the 3, reaching 97.5°. The difference is 7.5°."
+        hint: "Remember that the hour hand moves continuously rather than jumping from one number to another."
     },
 
     {
         instructions: "Q40: Final Brain Teaser",
-        question: "A bat and a ball cost R110 in total. The bat costs R100 more than the ball. How much does the ball cost?",
+        question: "A bat and a ball cost R110 in total. The bat costs R105 more than the ball. How much does the ball cost?",
         options: ["R5", "R10", "R15", "R20"],
         answer: 0,
-        example: "If the ball costs R5, the bat costs R105. Together they cost R110. The tempting answer of R10 is incorrect."
+        hint: "Read the wording carefully and pay attention to the difference between the two prices."
     }
 
 ];
